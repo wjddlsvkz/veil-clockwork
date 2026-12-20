@@ -16,15 +16,15 @@ small{color:#dfb078;letter-spacing:.3em}#track{width:min(70vw,315px);height:3px;
 <body><main><canvas id="unity-canvas" tabindex="0" aria-label="무명의 서 보스 선택"></canvas></main>
 <section id="portrait">휴대폰을 가로로 돌려 주세요.</section>
 <section id="loading"><small>V E I L　 /　 무명의 서</small><h1>보스 선택</h1><div id="track"><div id="fill"></div></div><div id="status">기록을 여는 중</div></section>
-<script src="Build/490abe21540c120269c1cb1d34b7a26d.loader.js"></script>
+<script src="Build/5245aa5786a44217764ce85d51d5f80c.loader.js"></script>
 <script>
 const canvas=document.getElementById('unity-canvas'),msg=document.getElementById('status');
 canvas.oncontextmenu=()=>false;
 function error(e){console.error(e);msg.textContent='게임을 열 수 없습니다. 브라우저에서 WebGL 2를 확인하고 새로고침해 주세요.'}
 if(typeof createUnityInstance!='function')error('loader unavailable');
 else createUnityInstance(canvas,{
-arguments:[],dataUrl:"Build/b44c281efed94c145a198786289f0078.data.unityweb",frameworkUrl:"Build/f65c135ebac1bdf105537cc41e5d818f.framework.js.unityweb",
-codeUrl:"Build/863d6ae297177a11b7761ea88bfd6ead.wasm.unityweb",streamingAssetsUrl:"StreamingAssets",
+arguments:[],dataUrl:"Build/7485503bd4fbfaa2d3ec043dc299763b.data.unityweb",frameworkUrl:"Build/065fe0ecebc5a216d32c66d3907b14eb.framework.js.unityweb",
+codeUrl:"Build/8f2a26b41ab593ad585d3f1ec5a27b73.wasm.unityweb",streamingAssetsUrl:"StreamingAssets",
 companyName:"Veil",productName:"Veil",productVersion:"1.1",devicePixelRatio:Math.min(window.devicePixelRatio||1,1.75)
 },v=>{document.getElementById('fill').style.width=v*100+'%';msg.textContent='기록을 여는 중　'+Math.floor(v*100)+'%'}).then(()=>{document.getElementById('loading').remove();canvas.focus()}).catch(error)
 </script></body></html>
